@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yousufalabri.github.io/maqam-al-harf/sitemap.xml
