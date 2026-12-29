@@ -1,13 +1,13 @@
 {
   "name": "مقام الحرف",
   "short_name": "مقام الحرف",
-  "description": "شِعرٌ · صوتٌ · أصالة — ديوان وأعمال يوسف جمعة العبري",
+  "description": "مقام الحرف — الأرشيف الشعري ليوسف بن جمعه بن شويرد العبري، سلطنة عُمان",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "../index.html",
   "scope": "../",
   "display": "standalone",
-  "background_color": "#f7f3ea",
+  "background_color": "#000000",
   "theme_color": "#0b3d2e",
   "icons": [
     {
