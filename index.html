@@ -1018,7 +1018,7 @@ var WORKS = [{"id": 2000001, "type": "poem", "title": "صَمْتِي لَيْس
     if(window.__mainReady||!window.__directWork)return;
     var w=window.__directWork;
     if(e.target.closest("[data-share]")){
-      var url="https://spoo.me/maqam-al-harf#poem/"+w.id;
+      var url="https://yousufalabri.github.io/maqam-al-harf/#poem/"+w.id;
       if(navigator.share)navigator.share({title:"«"+w.title+"» — مقام الحرف",text:"«"+w.title+"»\nمقام الحرف — كلمات يوسف جمعة العبري",url:url}).catch(function(){});
       else if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).catch(function(){});
     }else if(e.target.closest("[data-copy]")){
@@ -1183,9 +1183,9 @@ function toast(msg){
 
 
 /* ---------- مشاركة كل قصيدة وعمل برابط مباشر ----------
-   الرابط المباشر: الرابط الرسمي المختصر + #poem/<id>
+   الرابط المباشر: رابط GitHub الرسمي + #poem/<id>
    ويُفتح العمل مباشرة أيضاً بصيغة ?poem=<id> أو ?work=<id> أو #work/<id> */
-var SHARE_BASE="https://spoo.me/maqam-al-harf";
+var SHARE_BASE="https://yousufalabri.github.io/maqam-al-harf/";
 var SHARE_STR={
 ar:{share:"مشاركة",send:"إرسال / مشاركة",whatsapp:"واتساب",instagram:"إنستغرام",facebook:"فيسبوك",email:"البريد الإلكتروني",copyLink:"نسخ الرابط",native:"مشاركة عبر…",copiedLink:"نُسخ رابط القصيدة",igCopied:"نُسخ العنوان والرابط — الصقهما في إنستغرام",line:"مقام الحرف — كلمات يوسف جمعة العبري"},
 en:{share:"Share",send:"Send / share",whatsapp:"WhatsApp",instagram:"Instagram",facebook:"Facebook",email:"Email",copyLink:"Copy link",native:"Share via…",copiedLink:"Link copied",igCopied:"Title and link copied — paste them in Instagram",line:"Maqam Al Harf — words by Yousuf Juma Al Abri"},
